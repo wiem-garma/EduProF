@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-background: #f6f7ff;
+  --color-sidebar: #ffffff;
+  --color-surface: #ffffff;
+  --color-surface-soft: #f1f3ff;
+  --color-border: #e4e8f5;
+  --color-primary: #5538ee;
+  --color-primary-deep: #4427d7;
+  --color-primary-light: #8b6cff;
+  --color-accent: #23d0bd;
+  --color-success: #12b981;
+  --color-warning: #f59e0b;
+  --color-danger: #ef4444;
+  --color-ink: #14142b;
+  --color-muted: #535a73;
+  --color-soft-muted: #8a91a8;
+  --font-family-sans: Manrope, Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --bg: #f6f7ff;
+  --sidebar: #ffffff;
+  --surface: #ffffff;
+  --surface-soft: #f1f3ff;
+  --border: #e4e8f5;
+  --primary: #5538ee;
+  --primary-deep: #4427d7;
+  --primary-light: #8b6cff;
+  --accent: #23d0bd;
+  --success: #12b981;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+  --ink: #14142b;
+  --muted: #535a73;
+  --soft-muted: #8a91a8;
+  --shadow-card: 0 18px 40px rgba(40, 40, 90, 0.08);
+  --shadow-soft: 0 14px 28px rgba(85, 56, 238, 0.2);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+}
+
+body {
+  min-width: 320px;
+  margin: 0;
+  font-family: 'Manrope', Inter, ui-sans-serif, system-ui, sans-serif;
+  background: linear-gradient(180deg, #fbfcff 0%, #f6f7ff 48%, #eef2ff 100%);
+  color: var(--ink);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+::selection {
+  background: rgba(35, 208, 189, 0.22);
+  color: var(--ink);
+}
+
+.scrollbar-thin {
+  scrollbar-color: #c9cdea transparent;
+  scrollbar-width: thin;
+}
+
+.edu-card {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  box-shadow: var(--shadow-card);
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  border-radius: 999px;
+  padding: 0.25rem 0.55rem;
+  font-size: 0.72rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.chart-bar {
+  border-radius: 6px 6px 2px 2px;
+  background: linear-gradient(180deg, var(--primary-light), var(--primary));
+}
+
+.chart-bar:nth-child(3n) {
+  background: linear-gradient(180deg, #35dccb, #13b8a8);
+}
+
+.chart-bar:nth-child(4n) {
+  background: linear-gradient(180deg, #a994ff, var(--primary));
+}
